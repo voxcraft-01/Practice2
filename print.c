@@ -10,6 +10,8 @@ int main () {
     printf ("Print4\n");
 
     printf ("Print5\n");
+
+    printf ("Conflict?");
     
     return 0;
 }
