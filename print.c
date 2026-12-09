@@ -6,6 +6,6 @@ int main () {
     printf ("Print1\n");
 
     printf ("Merge");
-
+    
     return 0;
 }
