@@ -9,7 +9,7 @@ int main () {
     printf ("Print3\n");
     printf ("Print4\n");
 
-    printf ("Print6\n");
+    printf ("Print5\n");
     
     return 0;
 }
