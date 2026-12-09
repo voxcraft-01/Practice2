@@ -8,6 +8,8 @@ int main () {
     printf ("Print2\n"); 
     printf ("Print3\n");
     printf ("Print4\n");
+
+    printf ("Print6\n");
     
     return 0;
 }
